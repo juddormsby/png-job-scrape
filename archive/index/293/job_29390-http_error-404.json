@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "resource": "job_29390",
+  "category": "http_error",
+  "fingerprint_version": "advert-dom-v1",
+  "fingerprint_sha256": "278dc0a0b1371ea09f5cd0f45bf09f02b09dcfd36a851dfc177ad6b10a699eb0",
+  "source_path": "html/2026/12/job_29390/1ec2335d0b8ee776fa06946dba7ba12f6d39e7f367a82133106d2a072e83bb5a.html.gz",
+  "source_sha256": "1ec2335d0b8ee776fa06946dba7ba12f6d39e7f367a82133106d2a072e83bb5a"
+}
