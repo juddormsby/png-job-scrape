@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "run_id": "github-48697228292-1",
+  "source_commit": "090fbf33dfc57eb9c4ea05020bd7ed508826acd2",
+  "started_at": "2026-12-11T02:19:55.724253+00:00",
+  "finished_at": "2026-12-11T02:31:35.721657+00:00",
+  "status": "completed",
+  "manifest": "manifests/2026/12/github-48697228292-1.jsonl",
+  "observations": 265,
+  "stored_versions": 102,
+  "reused_versions": 163,
+  "network_errors": 0,
+  "details": {
+    "returned_jobs": 4325
+  }
+}
