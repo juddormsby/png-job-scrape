@@ -1,14 +1,14 @@
 {
-  "scrape_date": "2026-12-12T02:30:25.412551",
-  "total_jobs_found_on_page": 235,
-  "new_jobs_scraped": 8,
+  "scrape_date": "2026-12-13T02:30:45.032125",
+  "total_jobs_found_on_page": 229,
+  "new_jobs_scraped": 1,
   "jobs_retried": 0,
   "jobs_skipped": 0,
-  "jobs_updated": 227,
+  "jobs_updated": 228,
   "jobs_failed": 53,
   "failed_with_job_id": 53,
   "failed_without_job_id": 0,
-  "total_jobs_in_database": 4333,
+  "total_jobs_in_database": 4334,
   "failed_jobs": [
     {
       "url": "https://www.pngworkforce.com/jobs/view/assistant-chief-security-officer-acso-readvertise/25175",
