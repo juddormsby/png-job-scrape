@@ -1,10 +1,10 @@
 {
-  "scrape_date": "2027-01-01T02:19:40.113433",
+  "scrape_date": "2027-01-02T02:18:18.142729",
   "total_jobs_found_on_page": 104,
-  "new_jobs_scraped": 2,
+  "new_jobs_scraped": 0,
   "jobs_retried": 0,
   "jobs_skipped": 0,
-  "jobs_updated": 102,
+  "jobs_updated": 104,
   "jobs_failed": 58,
   "failed_with_job_id": 58,
   "failed_without_job_id": 0,
